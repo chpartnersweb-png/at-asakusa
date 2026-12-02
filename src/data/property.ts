@@ -1,10 +1,12 @@
 export const links = {
+  officialBooking: 'https://beds24.com/booking2.php?propid=250350&referer=iframe',
   firstFloor: 'https://www.airbnb.com/slink/9mBLsZDw',
   middleFloors: 'https://www.airbnb.com/slink/euzgUV22',
   upperFloors: 'https://www.airbnb.com/slink/xMPBloQ1',
   booking: 'https://www.booking.com/Share-I8DnDU',
   instagram: 'https://www.instagram.com/ray_minpaku',
   line: 'https://line.me/R/ti/p/@885ucpco',
+  whatsapp: 'https://wa.me/qr/QVTVHI4TP5U7C1',
   map: 'https://maps.app.goo.gl/p2prEVdT3JrmxAoN9',
 };
 

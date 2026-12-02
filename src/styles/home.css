@@ -186,6 +186,8 @@
 .reservation-notice { display: flex; align-items: center; gap: 16px; padding-block: 20px; margin-bottom: 17px; border-top: 1px solid var(--line); font-size: 11px; }
 .reservation-notice > svg { width: 25px; height: 25px; }
 .reservation-notice strong { margin-right: 12px; font-weight: 500; }
+.reservation-direct { display: flex; justify-content: center; margin-bottom: 34px; }
+.reservation-direct .button { width: min(100%, 380px); justify-content: center; font-size: 16px; }
 .reservation-row { display: grid; grid-template-columns: minmax(130px, .65fr) minmax(0, 1.8fr) minmax(180px, .8fr); align-items: center; gap: 35px; padding: 34px 12px 34px 0; border-top: 1px solid var(--line); transition: background .3s, padding .3s; }
 .reservation-row:last-child { border-bottom: 1px solid var(--line); }
 .reservation-row:hover { background: rgba(255, 255, 255, .22); padding-left: 15px; }
@@ -203,10 +205,10 @@
 .round-arrow svg { width: 21px; height: 21px; transition: transform .3s; }
 .reservation-row:hover .round-arrow { background: var(--green); color: var(--paper); border-color: var(--green); }
 .reservation-row:hover .round-arrow svg { transform: translate(2px, -2px); }
-.reservation-other { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 35px; }
+.reservation-other { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 35px; }
 .reservation-other a { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-block: 18px; border-bottom: 1px solid var(--line); font-size: 12px; }
 .reservation-other a > span { margin-right: auto; min-width: 0; }
-.reservation-other svg { width: 18px; height: 18px; }
+.reservation-other svg { width: 18px; height: 18px; flex-shrink: 0; }
 .reservation-small { margin-top: 22px; font-size: 9px; color: var(--muted); }
 
 @media (min-width: 1700px) { .hero-photo-wrap { max-width: 1720px; margin-inline: auto; } }
